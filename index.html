@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covima | Sitio en construcción</title>
+<meta name="description" content="Covima, constructora. Nuestro sitio web está en construcción.">
+<style>
+  :root {
+    --bg: #000;
+    --fg: #fff;
+    --muted: rgba(255, 255, 255, 0.55);
+    --line: rgba(255, 255, 255, 0.25);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px 16px;
+  }
+  main { max-width: 640px; animation: fade 1.4s ease both; }
+  h1 {
+    font-size: clamp(2.5rem, 10vw, 5rem);
+    font-weight: 300;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    padding-left: 0.35em; /* compensa el espaciado final */
+  }
+  .line {
+    width: 64px;
+    height: 1px;
+    background: var(--line);
+    margin: 32px auto;
+  }
+  p.status {
+    font-size: clamp(1rem, 3vw, 1.25rem);
+    font-weight: 300;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  p.sub {
+    margin-top: 16px;
+    font-size: 0.95rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  @keyframes fade {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { main { animation: none; } }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Covima</h1>
+    <div class="line"></div>
+    <p class="status">Sitio en construcción</p>
+    <p class="sub">Estamos trabajando en algo nuevo.<br>Muy pronto estaremos de vuelta.</p>
+  </main>
+</body>
+</html>
